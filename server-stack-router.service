@@ -1,0 +1,23 @@
+[Unit]
+Description=SOSSS Router Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/server-stack/router
+User=root
+Group=root
+
+ExecStartPre=/opt/server-stack/router/light-build.sh
+
+ExecStart=/opt/server-stack/router/start.sh
+
+ExecStop=/opt/server-stack/router/stop.sh
+
+Restart=always
+RestartSec=5
+
+Type=simple
+
+[Install]
+WantedBy=multi-user.target
