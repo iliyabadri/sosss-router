@@ -9,3 +9,4 @@ IP List:
 |10.100.100.2|router/empty|
 |10.100.100.100|cloudflare/cloudflared|
 |10.100.100.200|cloudflare/redsocks|
+|10.100.100.111|cloudflare/tor|
