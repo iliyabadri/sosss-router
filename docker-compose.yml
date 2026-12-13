@@ -1,0 +1,19 @@
+services:
+  empty:
+    container_name: server-stack-router-empty
+    build:
+      context: ./empty/
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    networks:
+      network:
+        ipv4_address: 10.100.100.2
+
+networks:
+  network:
+    name: server_stack_router_network
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.100.100.0/24
+          gateway: 10.100.100.1
