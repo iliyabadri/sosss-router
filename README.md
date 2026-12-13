@@ -1,3 +1,10 @@
 # /opt/server-stack generic router (RELEASE_1.1)
 
 This project should be located at the "/opt/server-stack/router/" directory on the server.
+
+IP List:
+|IP|Machine|
+|---|---|
+|10.100.100.1|Host Machine|
+|10.100.100.2|router/empty|
+|10.100.100.100|cloudflare/cloudflared|
