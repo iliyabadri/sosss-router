@@ -1,4 +1,4 @@
-# /opt/server-stack generic router (RELEASE_1.1)
+# /opt/server-stack generic router (RELEASE_1.2)
 
 This project should be located at the "/opt/server-stack/router/" directory on the server.
 
